@@ -1,0 +1,11 @@
+<resources>
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#00BCD4</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="downloading">#2196F3</color>
+    <color name="seeding">#4CAF50</color>
+    <color name="paused">#9E9E9E</color>
+    <color name="error">#F44336</color>
+</resources>
